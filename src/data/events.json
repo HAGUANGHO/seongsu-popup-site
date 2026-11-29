@@ -1,59 +1,7 @@
 {
- "checked": "2026-11-29 10:55",
- "updated": "2026-11-29 10:55",
+ "checked": "2026-11-30 05:13",
+ "updated": "2026-11-30 05:13",
  "events": [
-  {
-   "id": "m-cardcaptor-sakura-tea-party",
-   "title": "사쿠라와 토모요의 티 파티 (카드캡터 사쿠라 콜라보 카페)",
-   "kind": "popup",
-   "topic": "character",
-   "start": "2026-11-11",
-   "end": "2026-11-29",
-   "place": "무신사 스페이스 서울숲",
-   "address": "서울 성동구 서울숲2길 43",
-   "time": "",
-   "fee": "사전 예약 필수 (11월 4일부터 팝가에서 예약)",
-   "brand": "카드캡터 사쿠라",
-   "about": "일본 콜라보 카페 굿즈 15종과 캐릭터 음료 6종",
-   "gifts": [
-    {
-     "what": "복제 티켓",
-     "how": "참여 시 증정",
-     "note": "예약하고 입장한 사람에게 줘요, 수량이 떨어지면 끝나요"
-    }
-   ],
-   "link": "https://www.venturesquare.net/?p=1123060",
-   "source": "manual",
-   "reserve": true,
-   "lat": 37.54647,
-   "lng": 127.043465,
-   "added": "2026-10-31"
-  },
-  {
-   "id": "m-sensel-market-musinsa-beauty-space1",
-   "title": "센슬 마켓",
-   "kind": "popup",
-   "topic": "beauty",
-   "start": "2026-11-18",
-   "end": "2026-11-29",
-   "place": "무신사 뷰티 스페이스 1",
-   "address": "",
-   "time": "11:00~19:00",
-   "fee": "",
-   "brand": "센슬",
-   "about": "진열대에서 골라 나만의 센슬 키트를 만드는 팝업",
-   "gifts": [
-    {
-     "what": "랜덤 박스",
-     "how": "선착순",
-     "note": "매일 17:00~18:30에 열려요, 받는 조건·수량은 기사에 안 나왔어요"
-    }
-   ],
-   "link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=487771",
-   "source": "manual",
-   "nopin": true,
-   "added": "2026-11-23"
-  },
   {
    "id": "m-miniteen-snow-play-seongsu",
    "title": "세븐틴 미니틴 SNOW PLAY 팝업",
@@ -158,6 +106,37 @@
    "lat": 37.548308,
    "lng": 127.044086,
    "added": "2026-11-24"
+  },
+  {
+   "id": "m-illigo-winter26-musinsa-store-seongsu",
+   "title": "일리고 WINTER 26",
+   "kind": "popup",
+   "topic": "fashion",
+   "start": "2026-11-20",
+   "end": "2026-12-03",
+   "place": "무신사 스토어 성수",
+   "address": "서울 성동구 성수이로 74",
+   "time": "11:00~22:00",
+   "fee": "",
+   "brand": "일리고",
+   "about": "겨울 시즌 상품과 산리오 협업 상품을 보는 오프라인 팝업",
+   "gifts": [
+    {
+     "what": "키링·머플러·헌팅캡 등 사은품",
+     "how": "구매 시 증정",
+     "note": "시즌 상품 구매 금액에 따라 선착순"
+    },
+    {
+     "what": "스티커·뱃지 세트",
+     "how": "구매 시 증정",
+     "note": "챠미키티·초코캣 상품 구매 시 스티커 랜덤, 10만원 이상이면 뱃지 세트, 선착순"
+    }
+   ],
+   "link": "https://www.musinsa.com/content/1569543731374578106",
+   "source": "manual",
+   "lat": 37.541509,
+   "lng": 127.056362,
+   "added": "2026-11-30"
   },
   {
    "id": "m-2an-mauve-crush-musinsa-beauty-seongsu",
