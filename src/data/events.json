@@ -1,71 +1,7 @@
 {
- "checked": "2026-11-30 05:13",
- "updated": "2026-11-30 05:13",
+ "checked": "2026-12-01 05:15",
+ "updated": "2026-12-01 05:15",
  "events": [
-  {
-   "id": "m-miniteen-snow-play-seongsu",
-   "title": "세븐틴 미니틴 SNOW PLAY 팝업",
-   "kind": "popup",
-   "topic": "character",
-   "start": "2026-11-20",
-   "end": "2026-11-30",
-   "place": "성수동 (정확한 장소는 아직 안 알려졌어요)",
-   "address": "",
-   "time": "",
-   "fee": "",
-   "brand": "세븐틴 미니틴",
-   "about": "눈 내린 겨울 콘셉트의 공식 캐릭터 체험·굿즈 팝업",
-   "gifts": [
-    {
-     "what": "미니 키링 뽑기 자판기 체험",
-     "how": "뽑기",
-     "note": "참여 조건·유료 여부는 기사에 안 나왔어요, 위버스 사전 예약 11/17 11시"
-    }
-   ],
-   "link": "http://v.daum.net/v/20261116143031280",
-   "source": "manual",
-   "reserve": true,
-   "nopin": true,
-   "added": "2026-11-17"
-  },
-  {
-   "id": "m-nongshim-shin-ramyun-bunsik",
-   "title": "신라면 분식",
-   "kind": "popup",
-   "topic": "food",
-   "start": "2026-06-16",
-   "end": "2026-11-30",
-   "place": "스테이지 엑스 성수 52",
-   "address": "서울 성동구 성수일로4길 52",
-   "time": "11:00~20:00",
-   "fee": "",
-   "brand": "농심",
-   "about": "내 입맛대로 라면을 끓여 먹는 체험 매장",
-   "gifts": [],
-   "link": "https://www.nongshim.com/newsroom/news/view?id=180&category=all&page=1",
-   "source": "manual",
-   "lat": 37.542493,
-   "lng": 127.054305,
-   "added": "2026-10-22"
-  },
-  {
-   "id": "seoul-160284",
-   "title": "정선경 개인전 [길을 따라서 Along the Way]",
-   "kind": "exhibit",
-   "topic": "culture",
-   "start": "2026-11-21",
-   "end": "2026-11-30",
-   "place": "피노크",
-   "lat": 37.548416,
-   "lng": 127.043571,
-   "time": "12:00~19:00 / 네이버 플레이스 예약 방문 필요",
-   "fee": "무료",
-   "about": "",
-   "gifts": [],
-   "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160284&menuNo=200009",
-   "source": "seoul",
-   "added": "2026-11-24"
-  },
   {
    "id": "m-musinsa-standard-seoulsup-landmark-grand-open",
    "title": "무신사 스탠다드 서울숲 랜드마크 스토어 그랜드 오픈",
@@ -280,6 +216,37 @@
    "lat": 37.541817,
    "lng": 127.055283,
    "added": "2026-10-23"
+  },
+  {
+   "id": "m-skt-seedvault26-white-treasure-tree",
+   "title": "시드볼트 26 · 화이트 보물트리 (T 팩토리 연말 전시)",
+   "kind": "exhibit",
+   "topic": "tech",
+   "start": "2026-11-21",
+   "end": "2027-01-24",
+   "place": "T 팩토리 성수",
+   "address": "서울 성동구 연무장1길 7-1",
+   "time": "11:00~19:30",
+   "fee": "무료",
+   "brand": "SK텔레콤",
+   "about": "한 해를 AI로 돌아보는 체험과 유물 장식 트리 전시",
+   "gifts": [
+    {
+     "what": "기억 결산표와 메모리 카드 키링 2개",
+     "how": "참여 시 증정",
+     "note": "체험 웹사이트에서 질문에 답하고 체험을 마치면 받아요"
+    },
+    {
+     "what": "유물 모양 오너먼트와 보물길 지도",
+     "how": "선착순",
+     "note": "트리 앞에서 찍은 사진을 SNS에 올리고 1층에서 인증해요"
+    }
+   ],
+   "link": "https://news.sktelecom.com/233259",
+   "source": "manual",
+   "lat": 37.544935,
+   "lng": 127.050525,
+   "added": "2026-12-01"
   },
   {
    "id": "m-jjanggu-time-space-adventure",
