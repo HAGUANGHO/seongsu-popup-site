@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-01 18:46",
- "updated": "2026-12-01 05:15",
+ "checked": "2026-12-02 05:14",
+ "updated": "2026-12-02 05:14",
  "events": [
   {
    "id": "m-musinsa-standard-seoulsup-landmark-grand-open",
@@ -149,6 +149,37 @@
    "search": "팝콘D스퀘어 성수",
    "nopin": true,
    "added": "2026-11-09"
+  },
+  {
+   "id": "m-glamfarm-backstage-in-seongsu",
+   "title": "글램팜 '백스테이지 인 성수' 헤어 팝업",
+   "kind": "popup",
+   "topic": "beauty",
+   "start": "2026-12-05",
+   "end": "2026-12-13",
+   "place": "스테이지 엑스 성수 차봇",
+   "address": "",
+   "time": "11:00~20:00",
+   "fee": "무료",
+   "brand": "글램팜",
+   "about": "헤어 기기 체험과 1:1 스타일링 상담 팝업",
+   "gifts": [
+    {
+     "what": "무료 1:1 헤어 스타일링 상담 체험",
+     "how": "참여 시 증정",
+     "note": "12/5·6·12·13일, 1인 1회, 네이버 예약(12/1부터)이 필요해요"
+    },
+    {
+     "what": "현장 방문객 경품",
+     "how": "추첨",
+     "note": "방문객 대상 경품 추첨, 세부 경품은 기사에 없어요"
+    }
+   ],
+   "link": "https://www.mydaily.co.kr/page/view/2026113014563176859",
+   "source": "manual",
+   "search": "성수 스테이지 엑스 차봇",
+   "nopin": true,
+   "added": "2026-12-02"
   },
   {
    "id": "m-lovelive-15th-seoul-exhibition",
