@@ -1,7 +1,53 @@
 {
- "checked": "2026-12-04 19:33",
- "updated": "2026-12-04 19:33",
+ "checked": "2026-12-05 05:13",
+ "updated": "2026-12-05 05:13",
  "events": [
+  {
+   "id": "m-hwahae-verified-seoul-unveiled-mm-blue",
+   "title": "화해 '피부랑 화해하자' 뷰티 어워즈 팝업",
+   "kind": "popup",
+   "topic": "beauty",
+   "start": "2026-12-04",
+   "end": "2026-12-06",
+   "place": "MM블루 성수",
+   "address": "",
+   "time": "",
+   "fee": "",
+   "brand": "화해",
+   "about": "K뷰티 20여 개 브랜드 제품 체험과 성분 분석, 성분 키링 만들기",
+   "gifts": [
+    {
+     "what": "본품·샘플이 든 웰컴 기프트(30만원 상당)",
+     "how": "참여 시 증정",
+     "note": "받는 조건과 수량은 기사에 안 나왔어요"
+    }
+   ],
+   "link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=489932",
+   "source": "manual",
+   "search": "성수 MM블루",
+   "nopin": true,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "m-taeyeon-unspecial-nu-special-seongsu",
+   "title": "태연 <NU : SPECIAL> 정규 4집 팝업",
+   "kind": "popup",
+   "topic": "character",
+   "start": "2026-12-01",
+   "end": "2026-12-07",
+   "place": "MM 성수",
+   "address": "서울 성동구 연무장길 95",
+   "time": "",
+   "fee": "",
+   "brand": "태연",
+   "about": "정규 4집 발매를 기념해 방 세 개와 뮤비 미디어룸을 꾸민 팝업",
+   "gifts": [],
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289375",
+   "source": "manual",
+   "lat": 37.541332,
+   "lng": 127.059815,
+   "added": "2026-12-05"
+  },
   {
    "id": "m-2an-mauve-crush-musinsa-beauty-seongsu",
    "title": "투에이엔 '모브 크러쉬 컬렉션' 팝업",
@@ -312,6 +358,26 @@
    "source": "manual",
    "nopin": true,
    "added": "2026-11-17"
+  },
+  {
+   "id": "m-harrypotter-hogwarts-exhibition-seoul-lightium",
+   "title": "해리포터 호그와트 특별전",
+   "kind": "exhibit",
+   "topic": "culture",
+   "start": "2026-12-17",
+   "end": "2027-06-20",
+   "place": "더서울라이티움",
+   "address": "서울 성동구 서울숲2길 32-14",
+   "time": "10:00~19:00 (입장 마감 18:00)",
+   "fee": "35,000원",
+   "brand": "워너브라더스",
+   "about": "입학부터 숲 탐험까지 호그와트를 걷는 공식 라이선스 전시",
+   "gifts": [],
+   "link": "https://nol.yanolja.com/ticket/products/26015306",
+   "source": "manual",
+   "lat": 37.545646,
+   "lng": 127.043026,
+   "added": "2026-12-05"
   }
  ]
 }
