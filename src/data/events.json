@@ -1,38 +1,7 @@
 {
- "checked": "2026-12-03 01:37",
- "updated": "2026-12-03 01:37",
+ "checked": "2026-12-04 19:33",
+ "updated": "2026-12-04 19:33",
  "events": [
-  {
-   "id": "m-illigo-winter26-musinsa-store-seongsu",
-   "title": "일리고 WINTER 26",
-   "kind": "popup",
-   "topic": "fashion",
-   "start": "2026-11-20",
-   "end": "2026-12-03",
-   "place": "무신사 스토어 성수",
-   "address": "서울 성동구 성수이로 74",
-   "time": "11:00~22:00",
-   "fee": "",
-   "brand": "일리고",
-   "about": "겨울 시즌 상품과 산리오 협업 상품을 보는 오프라인 팝업",
-   "gifts": [
-    {
-     "what": "키링·머플러·헌팅캡 등 사은품",
-     "how": "구매 시 증정",
-     "note": "시즌 상품 구매 금액에 따라 선착순"
-    },
-    {
-     "what": "스티커·뱃지 세트",
-     "how": "구매 시 증정",
-     "note": "챠미키티·초코캣 상품 구매 시 스티커 랜덤, 10만원 이상이면 뱃지 세트, 선착순"
-    }
-   ],
-   "link": "https://www.musinsa.com/content/1569543731374578106",
-   "source": "manual",
-   "lat": 37.541509,
-   "lng": 127.056362,
-   "added": "2026-11-30"
-  },
   {
    "id": "m-2an-mauve-crush-musinsa-beauty-seongsu",
    "title": "투에이엔 '모브 크러쉬 컬렉션' 팝업",
@@ -139,6 +108,32 @@
    "search": "성수 스테이지 엑스 차봇",
    "nopin": true,
    "added": "2026-12-02"
+  },
+  {
+   "id": "m-oliveyoung-awards-2026-seongsu-popup",
+   "title": "올리브영 어워즈 2026 수상 상품 팝업 (올리브영N 성수)",
+   "kind": "popup",
+   "topic": "beauty",
+   "start": "2026-12-01",
+   "end": "2026-12-28",
+   "place": "올리브영N 성수 트렌드팟·1층 트렌드파운틴",
+   "address": "서울 성동구 연무장7길 13",
+   "time": "",
+   "fee": "",
+   "brand": "올리브영",
+   "about": "어워즈 수상 상품을 분야별로 모아 보여 주는 팝업",
+   "gifts": [
+    {
+     "what": "체험 연계 럭키드로우",
+     "how": "추첨",
+     "note": "참여 조건(구매 필요 여부)은 기사에 안 나왔어요. 미니어처 스쿱 이벤트는 구매 금액별. 트렌드팟 12/1~27, 트렌드파운틴 12/6~28"
+    }
+   ],
+   "link": "https://www.nocutnews.co.kr/news/6614093",
+   "source": "manual",
+   "lat": 37.544183,
+   "lng": 127.054483,
+   "added": "2026-12-04"
   },
   {
    "id": "m-lovelive-15th-seoul-exhibition",
