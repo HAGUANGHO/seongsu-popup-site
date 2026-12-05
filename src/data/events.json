@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-05 11:48",
- "updated": "2026-12-05 05:13",
+ "checked": "2026-12-06 05:12",
+ "updated": "2026-12-06 05:12",
  "events": [
   {
    "id": "m-hwahae-verified-seoul-unveiled-mm-blue",
@@ -358,6 +358,37 @@
    "source": "manual",
    "nopin": true,
    "added": "2026-11-17"
+  },
+  {
+   "id": "m-loeuvre-holiday-maison-seongsu",
+   "title": "루에브르 홀리데이 메종 팝업",
+   "kind": "popup",
+   "topic": "fashion",
+   "start": "2026-11-20",
+   "end": "2027-02-28",
+   "place": "루에브르 팝업 (성수동)",
+   "address": "",
+   "time": "",
+   "fee": "",
+   "brand": "루에브르",
+   "about": "파리 겨울 거리를 옮긴 공간과 윈터 컬렉션, 포토 테라스",
+   "gifts": [
+    {
+     "what": "홀리데이 카드·포토부스 촬영",
+     "how": "구매 시 증정",
+     "note": "구매 고객 전원, 금액대별 사은품도 있어요"
+    },
+    {
+     "what": "따뜻한 차 서비스",
+     "how": "참여 시 증정",
+     "note": "받는 조건은 기사에 안 나왔어요"
+    }
+   ],
+   "link": "https://www.gokorea.kr/news/articleView.html?idxno=887293",
+   "source": "manual",
+   "search": "성수 루에브르 팝업",
+   "nopin": true,
+   "added": "2026-12-06"
   },
   {
    "id": "m-harrypotter-hogwarts-exhibition-seoul-lightium",
