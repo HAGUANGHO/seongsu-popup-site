@@ -1,33 +1,7 @@
 {
- "checked": "2026-12-06 11:08",
- "updated": "2026-12-06 05:12",
+ "checked": "2026-12-07 05:14",
+ "updated": "2026-12-07 05:14",
  "events": [
-  {
-   "id": "m-hwahae-verified-seoul-unveiled-mm-blue",
-   "title": "화해 '피부랑 화해하자' 뷰티 어워즈 팝업",
-   "kind": "popup",
-   "topic": "beauty",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "place": "MM블루 성수",
-   "address": "",
-   "time": "",
-   "fee": "",
-   "brand": "화해",
-   "about": "K뷰티 20여 개 브랜드 제품 체험과 성분 분석, 성분 키링 만들기",
-   "gifts": [
-    {
-     "what": "본품·샘플이 든 웰컴 기프트(30만원 상당)",
-     "how": "참여 시 증정",
-     "note": "받는 조건과 수량은 기사에 안 나왔어요"
-    }
-   ],
-   "link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=489932",
-   "source": "manual",
-   "search": "성수 MM블루",
-   "nopin": true,
-   "added": "2026-12-05"
-  },
   {
    "id": "m-taeyeon-unspecial-nu-special-seongsu",
    "title": "태연 <NU : SPECIAL> 정규 4집 팝업",
@@ -154,6 +128,37 @@
    "search": "성수 스테이지 엑스 차봇",
    "nopin": true,
    "added": "2026-12-02"
+  },
+  {
+   "id": "m-onething-413project-balm-cafe",
+   "title": "원씽 × 413 프로젝트 팝업",
+   "kind": "popup",
+   "topic": "beauty",
+   "start": "2026-11-23",
+   "end": "2026-12-14",
+   "place": "카페 413 프로젝트 성수",
+   "address": "",
+   "time": "",
+   "fee": "",
+   "brand": "원씽",
+   "about": "병풀 밤 크림 신제품을 주제로 꾸민 콜라보 카페 공간",
+   "gifts": [
+    {
+     "what": "병풀 밤 크림 100ml 본품",
+     "how": "구매 시 증정",
+     "note": "콜라보 메뉴(밤크림라떼·밤브라우니) 주문 시, 수량은 기사에 안 나왔어요"
+    },
+    {
+     "what": "밤 크림 대용량 샘플",
+     "how": "참여 시 증정",
+     "note": "카카오톡 채널 추가 + 인스타그램 피드·스토리 업로드, 수량은 기사에 안 나왔어요"
+    }
+   ],
+   "link": "https://www.elle.co.kr/article/1913714",
+   "source": "manual",
+   "search": "성수 413 프로젝트",
+   "nopin": true,
+   "added": "2026-12-07"
   },
   {
    "id": "m-oliveyoung-awards-2026-seongsu-popup",
