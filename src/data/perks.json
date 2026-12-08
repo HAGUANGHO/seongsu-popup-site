@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08 16:00",
+ "checked": "2026-12-09 05:14",
  "perks": [
   {
    "id": "hyundai-sinchon-beauty-festa-diagnosis",
@@ -128,6 +128,38 @@
    "note": "1층 웰컴 기프트 벤딩머신에서 무신사 글로벌 앱 가입을 인증하면 받아요. 글로벌 방문객용, 수량 한정이라 소진 시 끝나요",
    "link": "https://www.musinsa.com/content/1569155937836893431",
    "checked": "2026-11-23"
+  },
+  {
+   "id": "beautyplay-myeongdong-free-beauty",
+   "title": "뷰티플레이 명동점 무료 메이크업·진단·스탬프 투어",
+   "brand": "뷰티플레이",
+   "channel": "store",
+   "place": "뷰티플레이 명동점",
+   "address": "서울 중구 명동길 73",
+   "area": "명동",
+   "start": "2026-12-01",
+   "end": "",
+   "what": "전문가 1:1 부분 메이크업·피부 진단·퍼스널 컬러 체험, 스탬프 투어 미션 5개 완료 시 K뷰티 샘플팩",
+   "how": "체험",
+   "note": "모두 무료, 일요일 휴무. 스탬프 투어는 12/1부터(끝나는 날은 기사에 안 나왔어요). 홍대점도 같은 체험",
+   "link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=492845",
+   "checked": "2026-12-08"
+  },
+  {
+   "id": "beautyplay-hongdae-sns-skincare",
+   "title": "뷰티플레이 홍대점 SNS 이벤트 스킨케어 정품",
+   "brand": "뷰티플레이",
+   "channel": "store",
+   "place": "뷰티플레이 홍대점",
+   "address": "서울 마포구 잔다리로 16",
+   "area": "홍대",
+   "start": "2026-12-01",
+   "end": "",
+   "what": "스킨케어 정품 1종",
+   "how": "인증",
+   "note": "SNS 연계 이벤트 참여 시, 세부 조건·수량·끝나는 날은 기사에 안 나왔어요. 무료 메이크업·피부 진단도 가능",
+   "link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=492845",
+   "checked": "2026-12-08"
   },
   {
    "id": "oliveyoung-beauty-mansion-seongsu",
