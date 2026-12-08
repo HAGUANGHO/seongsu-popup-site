@@ -1,58 +1,7 @@
 {
- "checked": "2026-12-07 11:19",
- "updated": "2026-12-07 05:14",
+ "checked": "2026-12-08 16:00",
+ "updated": "2026-12-08 16:00",
  "events": [
-  {
-   "id": "m-taeyeon-unspecial-nu-special-seongsu",
-   "title": "태연 <NU : SPECIAL> 정규 4집 팝업",
-   "kind": "popup",
-   "topic": "character",
-   "start": "2026-12-01",
-   "end": "2026-12-07",
-   "place": "MM 성수",
-   "address": "서울 성동구 연무장길 95",
-   "time": "",
-   "fee": "",
-   "brand": "태연",
-   "about": "정규 4집 발매를 기념해 방 세 개와 뮤비 미디어룸을 꾸민 팝업",
-   "gifts": [],
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16289375",
-   "source": "manual",
-   "lat": 37.541332,
-   "lng": 127.059815,
-   "added": "2026-12-05"
-  },
-  {
-   "id": "m-2an-mauve-crush-musinsa-beauty-seongsu",
-   "title": "투에이엔 '모브 크러쉬 컬렉션' 팝업",
-   "kind": "popup",
-   "topic": "beauty",
-   "start": "2026-11-11",
-   "end": "2026-12-07",
-   "place": "무신사 뷰티 성수 1층 무신사 스페이스",
-   "address": "서울 성동구 연무장길 87",
-   "time": "10:00~17:00",
-   "fee": "",
-   "brand": "투에이엔",
-   "about": "모브 톤 메이크업 룩을 직접 써 보는 신제품 체험 공간",
-   "gifts": [
-    {
-     "what": "립글로스 미니 + 모브 크러쉬 쇼핑백",
-     "how": "참여 시 증정",
-     "note": "포토존 사진을 인스타그램에 올리고 브랜드·무신사 뷰티 계정과 해시태그를 달면 받아요, 소진 시 종료"
-    },
-    {
-     "what": "메이크업 룩 카드 테스터 미션 본품",
-     "how": "참여 시 증정",
-     "note": "룩 카드 4종 중 하나로 테스터를 연출하면 받아요, 소진 시 종료"
-    }
-   ],
-   "link": "https://www.musinsa.com/content/1559102517848898888",
-   "source": "manual",
-   "lat": 37.541627,
-   "lng": 127.058981,
-   "added": "2026-11-18"
-  },
   {
    "id": "m-zzappy-offbeauty-seongsu-popup",
    "title": "째피 첫 브랜드 팝업",
