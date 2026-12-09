@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-09 14:22",
- "updated": "2026-12-09 05:14",
+ "checked": "2026-12-10 05:14",
+ "updated": "2026-12-10 05:14",
  "events": [
   {
    "id": "m-popcorn-d-square-seongsu-tcg",
@@ -275,6 +275,27 @@
    "lat": 37.540362,
    "lng": 127.055858,
    "added": "2026-11-21"
+  },
+  {
+   "id": "m-disney-starlight-village-sfactory",
+   "title": "디즈니 스타라이트 빌리지",
+   "kind": "popup",
+   "topic": "character",
+   "start": "2026-12-08",
+   "end": "2027-01-31",
+   "place": "에스팩토리 D동",
+   "address": "서울 성동구 연무장15길 11",
+   "time": "",
+   "fee": "",
+   "brand": "디즈니",
+   "about": "뉴욕 크리스마스 거리를 옮긴 디즈니·마블 체험 공간",
+   "gifts": [],
+   "link": "https://www.slist.kr/news/articleView.html?idxno=788263",
+   "source": "manual",
+   "reserve": true,
+   "lat": 37.542419,
+   "lng": 127.059111,
+   "added": "2026-12-10"
   },
   {
    "id": "m-ongredients-strawberry-house-2026",
