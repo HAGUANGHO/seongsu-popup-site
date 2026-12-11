@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-11 19:49",
- "updated": "2026-12-10 05:14",
+ "checked": "2026-12-12 05:14",
+ "updated": "2026-12-12 05:14",
  "events": [
   {
    "id": "m-popcorn-d-square-seongsu-tcg",
@@ -296,6 +296,32 @@
    "lat": 37.542419,
    "lng": 127.059111,
    "added": "2026-12-10"
+  },
+  {
+   "id": "m-stranger-things-10th-rect-commons",
+   "title": "기묘한 이야기 10주년 공식 팝업",
+   "kind": "popup",
+   "topic": "character",
+   "start": "2026-12-04",
+   "end": "2027-02-01",
+   "place": "렉트 커먼즈 성수",
+   "address": "",
+   "time": "11:00~21:00",
+   "fee": "1층 무료",
+   "brand": "넷플릭스",
+   "about": "호킨스 세트를 옮긴 미션형 체험과 공식 굿즈",
+   "gifts": [
+    {
+     "what": "팝업 한정 포토카드(6종 중 무작위)",
+     "how": "참여 시 증정",
+     "note": "2층 미션 스탬프 4개 이상, 1인 하루 1장"
+    }
+   ],
+   "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63620",
+   "source": "manual",
+   "search": "성수 렉트 커먼즈",
+   "nopin": true,
+   "added": "2026-12-12"
   },
   {
    "id": "m-ongredients-strawberry-house-2026",

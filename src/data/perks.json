@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11 19:49",
+ "checked": "2026-12-12 05:14",
  "perks": [
   {
    "id": "hyundai-sinchon-beauty-festa-diagnosis",
@@ -16,6 +16,22 @@
    "note": "무료, 스탬프 투어·럭키드로우도 있지만 조건은 안 알려졌어요",
    "link": "https://www.etoday.co.kr/news/view/2638817",
    "checked": "2026-10-23"
+  },
+  {
+   "id": "29cm-igu-home-seongsu-ornament-day",
+   "title": "이구홈 성수 일일 점장 오너먼트 나눔",
+   "brand": "29CM",
+   "channel": "store",
+   "place": "이구홈 성수",
+   "address": "서울 성동구 성수2가3동 273-38",
+   "area": "성수",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "what": "일일 점장이 나눠 주는 크리스마스 오너먼트",
+   "how": "방문",
+   "note": "12/19 오전 11:30부터, 신청 없이 현장 참여·소진 시 종료, 날씨에 따라 취소될 수 있어요",
+   "link": "https://www.29cm.co.kr/content/category-collection/2026/11/holiday-offline",
+   "checked": "2026-12-11"
   },
   {
    "id": "musinsa-checkin-stamp-stores",
