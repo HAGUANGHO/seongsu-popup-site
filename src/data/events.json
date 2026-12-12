@@ -1,27 +1,7 @@
 {
- "checked": "2026-12-12 19:54",
- "updated": "2026-12-12 05:14",
+ "checked": "2026-12-13 05:14",
+ "updated": "2026-12-13 05:14",
  "events": [
-  {
-   "id": "m-popcorn-d-square-seongsu-tcg",
-   "title": "팝콘D스퀘어 성수점 TCG 팝업",
-   "kind": "popup",
-   "topic": "character",
-   "start": "2026-11-12",
-   "end": "2026-12-12",
-   "place": "팝콘D스퀘어 성수점 5층",
-   "address": "",
-   "time": "",
-   "fee": "",
-   "brand": "대원미디어",
-   "about": "포켓몬·원피스·유희왕 카드 상품을 모은 팝업",
-   "gifts": [],
-   "link": "https://www.gamemeca.com/en/view.php?gid=1782930",
-   "source": "manual",
-   "search": "팝콘D스퀘어 성수",
-   "nopin": true,
-   "added": "2026-11-09"
-  },
   {
    "id": "m-glamfarm-backstage-in-seongsu",
    "title": "글램팜 '백스테이지 인 성수' 헤어 팝업",
@@ -52,6 +32,37 @@
    "search": "성수 스테이지 엑스 차봇",
    "nopin": true,
    "added": "2026-12-02"
+  },
+  {
+   "id": "m-arwe-holiday-in-seongsu-musinsa-beauty",
+   "title": "아르베 '홀리데이 인 성수' 팝업",
+   "kind": "popup",
+   "topic": "beauty",
+   "start": "2026-12-02",
+   "end": "2026-12-13",
+   "place": "무신사 뷰티 스페이스 1",
+   "address": "서울 성동구 연무장길 81",
+   "time": "10:00~20:00",
+   "fee": "",
+   "brand": "아르베",
+   "about": "비건 웰니스 브랜드 아르베의 홀리데이 향 체험 팝업",
+   "gifts": [
+    {
+     "what": "입장 대기 중 10초 맞히기 게임 웰컴 기프트",
+     "how": "참여 시 증정",
+     "note": "한정 수량, 소진 시 조기 종료"
+    },
+    {
+     "what": "바디워시 샘플",
+     "how": "참여 시 증정",
+     "note": "무신사에서 브랜드 좋아요 + 카카오톡 채널 추가, 현장 이벤트 참여 기회도 받아요"
+    }
+   ],
+   "link": "https://www.musinsa.com/content/1574295368387187607",
+   "source": "manual",
+   "lat": 37.541868,
+   "lng": 127.058341,
+   "added": "2026-12-13"
   },
   {
    "id": "m-onething-413project-balm-cafe",
