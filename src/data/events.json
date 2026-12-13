@@ -1,69 +1,7 @@
 {
- "checked": "2026-12-13 18:00",
- "updated": "2026-12-13 05:14",
+ "checked": "2026-12-14 05:14",
+ "updated": "2026-12-14 05:14",
  "events": [
-  {
-   "id": "m-glamfarm-backstage-in-seongsu",
-   "title": "글램팜 '백스테이지 인 성수' 헤어 팝업",
-   "kind": "popup",
-   "topic": "beauty",
-   "start": "2026-12-05",
-   "end": "2026-12-13",
-   "place": "스테이지 엑스 성수 차봇",
-   "address": "",
-   "time": "11:00~20:00",
-   "fee": "무료",
-   "brand": "글램팜",
-   "about": "헤어 기기 체험과 1:1 스타일링 상담 팝업",
-   "gifts": [
-    {
-     "what": "무료 1:1 헤어 스타일링 상담 체험",
-     "how": "참여 시 증정",
-     "note": "12/5·6·12·13일, 1인 1회, 네이버 예약(12/1부터)이 필요해요"
-    },
-    {
-     "what": "현장 방문객 경품",
-     "how": "추첨",
-     "note": "방문객 대상 경품 추첨, 세부 경품은 기사에 없어요"
-    }
-   ],
-   "link": "https://www.mydaily.co.kr/page/view/2026113014563176859",
-   "source": "manual",
-   "search": "성수 스테이지 엑스 차봇",
-   "nopin": true,
-   "added": "2026-12-02"
-  },
-  {
-   "id": "m-arwe-holiday-in-seongsu-musinsa-beauty",
-   "title": "아르베 '홀리데이 인 성수' 팝업",
-   "kind": "popup",
-   "topic": "beauty",
-   "start": "2026-12-02",
-   "end": "2026-12-13",
-   "place": "무신사 뷰티 스페이스 1",
-   "address": "서울 성동구 연무장길 81",
-   "time": "10:00~20:00",
-   "fee": "",
-   "brand": "아르베",
-   "about": "비건 웰니스 브랜드 아르베의 홀리데이 향 체험 팝업",
-   "gifts": [
-    {
-     "what": "입장 대기 중 10초 맞히기 게임 웰컴 기프트",
-     "how": "참여 시 증정",
-     "note": "한정 수량, 소진 시 조기 종료"
-    },
-    {
-     "what": "바디워시 샘플",
-     "how": "참여 시 증정",
-     "note": "무신사에서 브랜드 좋아요 + 카카오톡 채널 추가, 현장 이벤트 참여 기회도 받아요"
-    }
-   ],
-   "link": "https://www.musinsa.com/content/1574295368387187607",
-   "source": "manual",
-   "lat": 37.541868,
-   "lng": 127.058341,
-   "added": "2026-12-13"
-  },
   {
    "id": "m-onething-413project-balm-cafe",
    "title": "원씽 × 413 프로젝트 팝업",
@@ -165,6 +103,37 @@
    "lat": 37.546083,
    "lng": 127.060964,
    "added": "2026-10-31"
+  },
+  {
+   "id": "m-musinsa-store-seongsu-dec-shopinshop-2026",
+   "title": "무신사 스토어 성수 12월 숍인숍 (로타입·아캄·도씨·오프아워)",
+   "kind": "popup",
+   "topic": "fashion",
+   "start": "2026-12-01",
+   "end": "2026-12-31",
+   "place": "무신사 스토어 성수",
+   "address": "서울 성동구 성수이로 74",
+   "time": "11:00~22:00",
+   "fee": "",
+   "brand": "무신사 스토어",
+   "about": "네 브랜드가 12월 한 달 입점한 숍인숍",
+   "gifts": [
+    {
+     "what": "로타입 금액별 사은품(양말·룸 스프레이 또는 디퓨저·블랭킷)",
+     "how": "구매 시 증정",
+     "note": "10만원 이상 양말, 20만원 이상 룸 스프레이·디퓨저, 30만원 이상 블랭킷"
+    },
+    {
+     "what": "도씨·오프아워 파우치와 랜덤 스크런치",
+     "how": "구매 시 증정",
+     "note": "수량 한정"
+    }
+   ],
+   "link": "https://www.musinsa.com/content/1574617547842512471",
+   "source": "manual",
+   "lat": 37.541509,
+   "lng": 127.056362,
+   "added": "2026-12-14"
   },
   {
    "id": "m-chanel-beauty-holiday-seongsu-2026",
