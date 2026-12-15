@@ -1,22 +1,6 @@
 {
- "checked": "2026-12-15 05:13",
+ "checked": "2026-12-16 00:19",
  "perks": [
-  {
-   "id": "hyundai-sinchon-beauty-festa-diagnosis",
-   "title": "신촌 뷰티페스타 무료 피부·퍼스널 컬러 진단",
-   "brand": "현대백화점",
-   "channel": "store",
-   "place": "현대백화점 신촌점 유플렉스 5층",
-   "address": "서울 서대문구 신촌로 83",
-   "area": "신촌",
-   "start": "2026-10-22",
-   "end": "2026-12-15",
-   "what": "AI 피부·두피 진단, 퍼스널 컬러 진단",
-   "how": "체험",
-   "note": "무료, 스탬프 투어·럭키드로우도 있지만 조건은 안 알려졌어요",
-   "link": "https://www.etoday.co.kr/news/view/2638817",
-   "checked": "2026-10-23"
-  },
   {
    "id": "29cm-igu-home-seongsu-ornament-day",
    "title": "이구홈 성수 일일 점장 오너먼트 나눔",
