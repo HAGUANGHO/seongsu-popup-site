@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-17 10:43",
- "updated": "2026-12-15 05:13",
+ "checked": "2026-12-18 09:16",
+ "updated": "2026-12-18 09:16",
  "events": [
   {
    "id": "m-musinsa-run-seoulsup-winter-running-sale-2026",
@@ -71,6 +71,24 @@
    "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160453&menuNo=200008",
    "source": "seoul",
    "added": "2026-12-09"
+  },
+  {
+   "id": "seoul-160580",
+   "title": "[성동문화재단] 성수아뜰리에 연말기획전시 《겨울, 서로의 온기가 되는 풍경》",
+   "kind": "exhibit",
+   "topic": "culture",
+   "start": "2026-12-10",
+   "end": "2026-12-31",
+   "place": "스탈릿 성수 3층 성수아뜰리에 (성수역 4번 출구 외부 연결통로)",
+   "lat": 37.544462,
+   "lng": 127.055413,
+   "time": "10:00~18:00 (일·월·공휴일 휴관)",
+   "fee": "무료",
+   "about": "",
+   "gifts": [],
+   "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160580&menuNo=200009",
+   "source": "seoul",
+   "added": "2026-12-18"
   },
   {
    "id": "m-lovelive-15th-seoul-exhibition",
