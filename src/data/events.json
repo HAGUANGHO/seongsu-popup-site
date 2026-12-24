@@ -1,33 +1,7 @@
 {
- "checked": "2026-12-23 10:06",
- "updated": "2026-12-18 09:16",
+ "checked": "2026-12-24 10:14",
+ "updated": "2026-12-24 10:14",
  "events": [
-  {
-   "id": "m-musinsa-run-seoulsup-winter-running-sale-2026",
-   "title": "무신사 런 서울숲 '윈터 러닝 세일' 팝업",
-   "kind": "popup",
-   "topic": "fashion",
-   "start": "2026-12-03",
-   "end": "2026-12-23",
-   "place": "무신사 런 서울숲",
-   "address": "서울 성동구 서울숲2길 22-1",
-   "time": "11:00~21:00",
-   "fee": "",
-   "brand": "무신사 런",
-   "about": "러닝 방한 의류·용품을 모아 할인하는 겨울 팝업",
-   "gifts": [
-    {
-     "what": "무신사 체크인 완주 선물",
-     "how": "참여 시 증정",
-     "note": "2층 체크인 스테이션에 휴대폰을 대 스탬프를 모으면 받아요(12/31까지)"
-    }
-   ],
-   "link": "https://www.musinsa.com/content/1576779441399390262",
-   "source": "manual",
-   "lat": 37.546949,
-   "lng": 127.041053,
-   "added": "2026-12-15"
-  },
   {
    "id": "m-oliveyoung-awards-2026-seongsu-popup",
    "title": "올리브영 어워즈 2026 수상 상품 팝업 (올리브영N 성수)",
