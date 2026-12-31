@@ -1,25 +1,7 @@
 {
- "checked": "2026-12-30 10:48",
- "updated": "2026-12-29 12:30",
+ "checked": "2026-12-31 10:32",
+ "updated": "2026-12-31 10:32",
  "events": [
-  {
-   "id": "seoul-160453",
-   "title": "Dear you : 한 해의 끝에서, 나에게 보내는 초대장",
-   "kind": "event",
-   "topic": "culture",
-   "start": "2026-12-30",
-   "end": "2026-12-30",
-   "place": "서울북카페 센버스 (성수동2가 278-35)",
-   "lat": 37.545894,
-   "lng": 127.061513,
-   "time": "20:00",
-   "fee": "자유석 30,000원",
-   "about": "클래식기타와 피아노 그리고 테너가 만나 한 해의 당신에게 소중한 편지를 보냅니다.",
-   "gifts": [],
-   "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160453&menuNo=200008",
-   "source": "seoul",
-   "added": "2026-12-09"
-  },
   {
    "id": "seoul-160580",
    "title": "[성동문화재단] 성수아뜰리에 연말기획전시 《겨울, 서로의 온기가 되는 풍경》",
